@@ -1,5 +1,5 @@
 {% set name = "pytest-regressions" %}
-{% set version = "3.1.0" %}
+{% set version = "3.1.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: b73ce96f85c9704cdd336319642ae17aa0756f2aedebde8ccba13eb30b6cbed6
+  sha256: 98e87a563c7c1c38b0c419f6767d55595c7456b2b24164d23d5f465987633f7e
 
 build:
   noarch: python
